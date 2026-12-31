@@ -26,6 +26,11 @@ An MCP (Model Context Protocol) server that exposes Jellyfin media server manage
 | `get_playlist_items` | List items in a playlist (includes IDs needed for removal) |
 | `modify_playlist` | Add and/or remove items from a playlist |
 | `delete_playlist` | Delete a playlist |
+| `list_collections` | List collections |
+| `create_collection` | Create a collection |
+| `get_collection_items` | List items in a collection |
+| `modify_collection` | Add or remove items in a collection |
+| `delete_collection` | Delete a collection |
 | `list_scheduled_tasks` | List all scheduled tasks with IDs, names, and states |
 | `run_scheduled_task` | Trigger a scheduled task to run immediately |
 | `server_status` | Get server info, active sessions, scheduled tasks, and activity log |
@@ -39,6 +44,7 @@ After making code changes, run the relevant impacted test specs against the live
 - `tests/test_03_playlists.spec.md` — playlist CRUD and modification
 - `tests/test_04_scheduled_tasks.spec.md` — scheduled task listing and triggering
 - `tests/test_05_server_status.spec.md` — server status sections
+- `tests/test_06_collections.spec.md` — collections
 
 ## Authentication
 
